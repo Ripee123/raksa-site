@@ -18,7 +18,7 @@
       eyebrow: 'Android-sovellus rakentamiseen',
       title: 'Mitat ja jaot selkeästi työmaalla',
       lead: 'Raksa ratkaisee suorakulmaisen kolmion, laskee mittapisteet toistuville rakenteille, kuten tolppajaolle ja rimoitukselle, sekä laskee eri muotojen pinta-alat ja tilavuudet. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.',
-      explore: 'Katso työkalut', joinTest: 'Liity testaajaksi',
+      explore: 'Katso työkalut',
       status: 'Android 8.0 tai uudempi',
       playComing: 'Tulossa Google Playhin', playGet: 'Lataa Google Playsta',
       toolsEyebrow: 'Työkalut', toolsTitle: 'Neljä laskinta rakentamiseen',
@@ -72,9 +72,7 @@
       supportDescription: 'Raksa-sovelluksen tuki: ongelmaraportin sisältö, yhteystiedot, sovelluksen tietojen tyhjentäminen ja käyttöohjeita.',
       supportEyebrow: 'Raksa · Rakennuslaskuri', supportTitle: 'Tuki ja palaute',
       supportLead: 'Näin saat apua Raksan käyttöön ja ilmoitat ongelmasta tai palautteesta.',
-      mainNav: 'Päävalikko', menu: 'Valikko', navBeta: 'Testaus',
-      betaPageTitle: 'Raksa | Beta-testaus',
-      betaDescription: 'Liity Raksan testaajaksi: ohjeet Raksan Google-ryhmään ja Google Playn suljettuun Android-testiin liittymiseen.'
+      mainNav: 'Päävalikko', menu: 'Valikko'
     },
     en: {
       skip: 'Skip to content', subtitle: 'Construction calculator', settings: 'Settings', language: 'Language', theme: 'Theme',
@@ -87,7 +85,7 @@
       eyebrow: 'Android app for construction',
       title: 'Clear measurements and layouts on site',
       lead: 'Raksa solves right triangles, calculates measurement points for repeating structures such as stud and batten spacing, and works out areas and volumes of different shapes. The calculators work offline and without a user account.',
-      explore: 'View the tools', joinTest: 'Become a tester',
+      explore: 'View the tools',
       status: 'Android 8.0 or later',
       playComing: 'Coming to Google Play', playGet: 'Get it on Google Play',
       toolsEyebrow: 'Tools', toolsTitle: 'Four calculators for construction',
@@ -141,16 +139,14 @@
       supportDescription: 'Support for the Raksa app: what to include in a problem report, contact details, clearing the app data and usage guidance.',
       supportEyebrow: 'Raksa · Construction calculator', supportTitle: 'Support and feedback',
       supportLead: 'How to get help with Raksa and report a problem or send feedback.',
-      mainNav: 'Main menu', menu: 'Menu', navBeta: 'Testing',
-      betaPageTitle: 'Raksa | Beta testing',
-      betaDescription: 'Become a Raksa tester: how to join the Raksa Google Group and the closed Android test on Google Play.'
+      mainNav: 'Main menu', menu: 'Menu'
     }
   };
 
   const root = document.documentElement;
   const darkQuery = matchMedia('(prefers-color-scheme: dark)');
   /* Each page declares itself with <body data-page="…">; the title key follows from it. */
-  const PAGE_TITLE_KEYS = { home: 'pageTitle', privacy: 'privacyPageTitle', support: 'supportPageTitle', beta: 'betaPageTitle' };
+  const PAGE_TITLE_KEYS = { home: 'pageTitle', privacy: 'privacyPageTitle', support: 'supportPageTitle' };
   const titleKey = PAGE_TITLE_KEYS[document.body.dataset.page] || PAGE_TITLE_KEYS.home;
   const store = {
     get(key) { try { return localStorage.getItem(key); } catch { return null; } },
