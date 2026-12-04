@@ -144,7 +144,6 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 .primary:hover { box-shadow: 0 12px 28px color-mix(in srgb, var(--accent) 32%, transparent); }
 .secondary { border: 1px solid var(--border); }
 .play-icon { flex: none; width: 18px; height: 18px; margin-right: 10px; fill: currentColor; }
-.play-pending { color: var(--muted); background: var(--surface-2); border: 1px dashed var(--border); cursor: default; }
 .secondary:hover { background: color-mix(in srgb, var(--accent) 7%, transparent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
 
 /* Hero */

@@ -2,15 +2,11 @@
 (() => {
   'use strict';
 
-  /* Google Play store listing. Set the final URL here once the app is published;
-     until then the home page shows a neutral "Coming to Google Play" state. */
-  const PLAY_STORE_URL = '';
-
   const STRINGS = {
     fi: {
       skip: 'Siirry sisältöön', subtitle: 'Rakennuslaskuri', settings: 'Asetukset', language: 'Kieli', theme: 'Teema',
       system: 'Järjestelmä', light: 'Vaalea', dark: 'Tumma', privacy: 'Tietosuoja', home: 'Etusivu', support: 'Tuki', footerNav: 'Alatunniste',
-      version: 'Versio 1.3.207', aiNote: 'Kehitetty tekoälyn avustamana',
+      version: 'Versio 1.3.210', aiNote: 'Kehitetty tekoälyn avustamana',
       pageTitle: 'Raksa | Rakennuslaskuri',
       pageDescription: 'Raksa on Android-sovellus rakentamisen laskentaan: suorakulmainen kolmio, mitoitus, pinta-alat ja tilavuudet 3D-kuvineen. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.',
       ogDescription: 'Kolmiolaskin, mitoitus, pinta-alat ja tilavuudet rakennustyön käytännön tilanteisiin. Laskimet toimivat ilman verkkoyhteyttä.',
@@ -20,7 +16,7 @@
       lead: 'Raksa ratkaisee suorakulmaisen kolmion, laskee mittapisteet toistuville rakenteille, kuten tolppajaolle ja rimoitukselle, sekä laskee eri muotojen pinta-alat ja tilavuudet. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.',
       explore: 'Katso työkalut',
       status: 'Android 8.0 tai uudempi',
-      playComing: 'Tulossa Google Playhin', playGet: 'Lataa Google Playsta',
+      playGet: 'Lataa Google Playsta',
       toolsEyebrow: 'Työkalut', toolsTitle: 'Neljä laskinta rakentamiseen',
       triangleTitle: 'Kolmiolaskin',
       triangleText: 'Anna kaksi arvoa, joista ainakin toinen on sivu. Raksa laskee muut sivut, kulmat, pinta-alan, piirin ja kaltevuuden jo kirjoittaessasi.',
@@ -77,7 +73,7 @@
     en: {
       skip: 'Skip to content', subtitle: 'Construction calculator', settings: 'Settings', language: 'Language', theme: 'Theme',
       system: 'System', light: 'Light', dark: 'Dark', privacy: 'Privacy', home: 'Home', support: 'Support', footerNav: 'Footer',
-      version: 'Version 1.3.207', aiNote: 'Developed with AI assistance',
+      version: 'Version 1.3.210', aiNote: 'Developed with AI assistance',
       pageTitle: 'Raksa | Construction calculator',
       pageDescription: 'Raksa is an Android app for construction calculations: right triangles, dimensioning, areas and volumes with 3D views. The calculators work offline and without a user account.',
       ogDescription: 'Triangle calculator, dimensioning, areas and volumes for practical construction work. The calculators work offline.',
@@ -87,7 +83,7 @@
       lead: 'Raksa solves right triangles, calculates measurement points for repeating structures such as stud and batten spacing, and works out areas and volumes of different shapes. The calculators work offline and without a user account.',
       explore: 'View the tools',
       status: 'Android 8.0 or later',
-      playComing: 'Coming to Google Play', playGet: 'Get it on Google Play',
+      playGet: 'Get it on Google Play',
       toolsEyebrow: 'Tools', toolsTitle: 'Four calculators for construction',
       triangleTitle: 'Triangle calculator',
       triangleText: 'Enter two values, at least one of them a side. Raksa calculates the remaining sides, angles, area, perimeter and slope ratio as you type.',
@@ -220,19 +216,6 @@
       link.focus();
     });
   });
-
-  if (PLAY_STORE_URL) {
-    document.querySelectorAll('[data-play-store]').forEach((pending) => {
-      const link = document.createElement('a');
-      link.className = 'button primary play-link';
-      link.href = PLAY_STORE_URL;
-      link.rel = 'noopener';
-      const label = pending.querySelector('[data-i18n]');
-      if (label) label.dataset.i18n = 'playGet';
-      link.append(...pending.childNodes);
-      pending.replaceWith(link);
-    });
-  }
 
   const themeSelect = document.getElementById('theme');
   const languageSelect = document.getElementById('language');
