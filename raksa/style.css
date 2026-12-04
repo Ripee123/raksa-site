@@ -216,6 +216,7 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.site-footer small span { white-space: nowrap; }
 
 /* Responsive */
 @media (max-width: 800px) {

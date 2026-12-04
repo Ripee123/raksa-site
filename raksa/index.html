@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=30">
+<link rel="stylesheet" href="style.css?v=31">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raksa">
 <meta property="og:title" content="Raksa | Rakennuslaskuri" data-i18n-content="pageTitle">
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="fi_FI">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<script src="site.js?v=30" defer></script>
+<script src="site.js?v=31" defer></script>
 </head>
 <body data-page="home">
 <a class="skip" href="#main" data-i18n="skip">Siirry sisältöön</a>
@@ -59,7 +59,7 @@
     <div class="hero-text">
       <p class="eyebrow" data-i18n="eyebrow">Android-sovellus rakentamiseen</p>
       <h1 data-i18n="title">Mitat ja jaot selkeästi työmaalla</h1>
-      <p class="lead" data-i18n="lead">Raksa ratkaisee suorakulmaisen kolmion, laskee mittapisteet toistuville rakenteille, kuten tolppajaolle ja rimoitukselle, sekä laskee eri muotojen pinta-alat ja tilavuudet. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.</p>
+      <p class="lead" data-i18n="lead">Raksa ratkaisee suorakulmaisen kolmion, laskee mittapisteet toistuville rakenteille, kuten tolppajaolle ja rimoitukselle, sekä eri muotojen pinta-alat ja tilavuudet. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.</p>
       <div class="actions">
         <span class="button play-pending" data-play-store><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span data-i18n="playComing">Tulossa Google Playhin</span></span>
         <a class="button secondary" href="#tools" data-i18n="explore">Katso työkalut</a>
@@ -97,7 +97,7 @@
         <p data-i18n="dimText">Laske mittapisteet ja materiaalien paikat aloituksen, jaon, mitan tai pisteiden määrän perusteella. Tulos päivittyy heti, kun muutat arvoja.</p>
         <ul>
           <li data-i18n="dim1">Kolme laskentatapaa: Jaotettu (tunnettu pisteiden määrä), Mitoitettu (kiinteä jako annettuun mittaan) ja Sovitettu (jako sovitetaan annettuun pituuteen)</li>
-          <li data-i18n="dim2">Materiaalin vahvuus, keskitys välin tai pisteen mukaan sekä lukittava mitta tai jako</li>
+          <li data-i18n="dim2">Materiaalin vahvuus, keskitys välin tai pisteen mukaan ja lukittava mitta</li>
           <li data-i18n="dim3">Mittajana, jota voi zoomata koko näytössä, ja mittapisteiden lista</li>
         </ul>
       </div>
@@ -110,10 +110,10 @@
       <div class="tool-text">
         <span class="tool-number">03</span>
         <h3 data-i18n="areasTitle">Pinta-alat</h3>
-        <p data-i18n="areasText">Laske pohjan, yläpinnan ja sivujen pinta-alat erikseen ja yhteensä. Valitse muoto ja anna mitat – kaksi mittaa riittää alkuun.</p>
+        <p data-i18n="areasText">Laske pohjan, yläpinnan ja sivujen pinta-alat erikseen ja yhteensä. Valitse muoto ja anna mitat. Alkuun riittää kaksi mittaa.</p>
         <ul>
           <li data-i18n="area1">Nelikulmio ja ympyrä; yläpinta tasainen, vino, taitettu tai viistetty ja nurkkiin 0–4 sisennystä</li>
-          <li data-i18n="area2">Aukot suorakaiteena tai ympyränä valitulta pinnalta – sijainnin voi siirtää vetämällä – ja kappalemäärä</li>
+          <li data-i18n="area2">Aukot suorakaiteena tai ympyränä valitulle pinnalle. Aukon voi kopioida ja siirtää 3D-kuvassa vetämällä.</li>
           <li data-i18n="area3">3D-kuva: käännä, zoomaa, muuta mittoja vetämällä ja tarkastele koko näytössä</li>
         </ul>
       </div>
@@ -126,10 +126,10 @@
       <div class="tool-text">
         <span class="tool-number">04</span>
         <h3 data-i18n="volumesTitle">Tilavuudet</h3>
-        <p data-i18n="volumesText">Laske kappaleen tilavuus, paino ja litrat – esimerkiksi betonivalu, perustus tai astian vesimäärä.</p>
+        <p data-i18n="volumesText">Laske esimerkiksi betonivalun, perustuksen tai astian vesimäärän tilavuus, paino ja litrat.</p>
         <ul>
           <li data-i18n="vol1">Nelikulmio samoin yläpinnoin ja sisennyksin kuin pinta-aloissa, ympyrä ja pallo sekä perustus: pilariantura tai antura-sokkeli, myös suorakaiteen muotoisena renkaana</li>
-          <li data-i18n="vol2">Määrä, hävikki ja paino materiaalin tiheydestä valmiilla materiaaleilla; perustuksen osat eriteltyinä</li>
+          <li data-i18n="vol2">Kappalemäärä ja paino materiaalin tiheydestä, valmiina tavallisten rakennusmateriaalien tiheydet. Perustuksen osat eritellään.</li>
           <li data-i18n="vol3">Tulos myös litroina ja 3D-kuva kappaleesta</li>
         </ul>
       </div>
@@ -148,7 +148,7 @@
       <li><h3 data-i18n="f1Title">Laskimet ilman verkkoyhteyttä</h3><p data-i18n="f1Text">Laskenta tapahtuu puhelimessa, eikä käyttäjätiliä tarvita. Verkkoyhteys tarvitaan vain, kun otat käyttöön automaattisesti käännetyn kielen.</p></li>
       <li><h3 data-i18n="f2Title">Kopioi, jaa ja vie</h3><p data-i18n="f2Text">Tulosarvon napautus kopioi luvun, jakopainike lähettää tulokset kuvana ja vientipainike siirtää mitat toiseen laskimeen, esimerkiksi kolmiosta tilavuuteen.</p></li>
       <li><h3 data-i18n="f3Title">Tallentuu automaattisesti</h3><p data-i18n="f3Text">Arvot ja asetukset ovat tallessa, kun avaat sovelluksen uudelleen. Tyhjennyksen voi perua.</p></li>
-      <li><h3 data-i18n="f4Title">Omat asetukset</h3><p data-i18n="f4Text">Mitat millimetreinä, 0–3 desimaalia, järjestelmän, vaalea tai tumma teema sekä etusivun laskimet haluamaasi järjestykseen.</p></li>
+      <li><h3 data-i18n="f4Title">Omat asetukset</h3><p data-i18n="f4Text">Pituusyksikkö kentittäin (mm, cm tai m), 0–3 desimaalia, järjestelmän, vaalea tai tumma teema ja etusivun laskimet haluamaasi järjestykseen.</p></li>
       <li><h3 data-i18n="f5Title">Kielet</h3><p data-i18n="f5Text">Sovellus on suomeksi ja englanniksi. Lisäksi yli 50 kieltä on saatavilla automaattisena käännöksenä, joka voi olla epätarkka.</p></li>
       <li><h3 data-i18n="f6Title">Laskut suoraan kenttään</h3><p data-i18n="f6Text">Raksan oma laskinnäppäimistö: kirjoita kenttään lasku, kuten 2400 ÷ 4 + 15, ja näet tuloksen heti.</p></li>
     </ul>
@@ -157,8 +157,8 @@
   <section class="future container">
     <div>
       <p class="eyebrow" data-i18n="development">Kehitys</p>
-      <h2 data-i18n="grow">Raksa kasvaa harkitusti</h2>
-      <p data-i18n="growText">Sovellusta laajennetaan vaiheittain pitäen työkalut selkeinä, käytännöllisinä ja ilman verkkoyhteyttä toimivina.</p>
+      <h2 data-i18n="grow">Mitä on tulossa</h2>
+      <p data-i18n="growText">Raksaa kehitetään vähitellen, ja uudetkin työkalut toimivat ilman verkkoyhteyttä.</p>
     </div>
     <ul class="future-list">
       <li data-i18n="next1">Lisää rakentamisen laskureita ja käytännön työkaluja</li>
@@ -177,7 +177,7 @@
     <a href="privacy.html" data-i18n="privacy">Tietosuoja</a>
     <a href="support.html" data-i18n="support">Tuki</a>
   </nav>
-  <small><span data-i18n="version">Versio 1.3.173</span> · © 2026 Rikalo</small>
+  <small><span data-i18n="version">Versio 1.3.207</span> · © 2026 Rikalo · <span data-i18n="aiNote">Kehitetty tekoälyn avustamana</span></small>
 </footer>
 </body>
 </html>
