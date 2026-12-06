@@ -62,7 +62,7 @@
       storyOpen: 'Raksan tausta', storyFooter: 'Taustaa', storyEyebrow: 'Taustaa', close: 'Sulje',
       storyTitle: 'Rakennusalan ammattilaisen kehittämä',
       story1: 'Itse olen ammatiltani talonrakentaja ja työskennellyt rakennusalalla vuodesta 2012. Tällä hetkellä opiskelen rakennusinsinööriksi.',
-      story2: 'Raksa sai alkunsa omasta tarpeesta. Halusin puhelimeen näppärän työkalun erityisesti ristimittojen laskemiseen, mutta sopivaa ei löytynyt. Tein siksi itselleni yksinkertaisen sovelluksen, joka on palvellut minua hyvin.',
+      story2: 'Raksa sai alkunsa omasta tarpeesta. Halusin puhelimeen näppärän työkalun erityisesti ristimittojen laskemiseen, mutta sopivaa ei löytynyt. Kehitin siksi itselleni yksinkertaisen sovelluksen, joka on palvellut minua hyvin.',
       story3: 'Räätälöin sovellusta omiin työtehtäviini ja hioin sitä käytännön työssä. Ratkaisut perustuvat laajaan työkokemukseeni, ja laskimet on tehty niihin tilanteisiin, joita rakennustyössä tulee vastaan.',
       story4: 'Laajempi jatkokehitys ja ideointi on tehty tekoälyn avustamana. Se on mahdollistanut laajemman tuotekehityksen, mutta jokainen toiminto ja yksityiskohta on mietitty tarkasti rakennustyön kannalta.',
       story5: 'Tärkeintä on selkeys, yksinkertaisuus ja nopeus.',
