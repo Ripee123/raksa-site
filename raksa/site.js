@@ -136,7 +136,7 @@
       storyOpen: 'About Raksa', storyFooter: 'Background', storyEyebrow: 'Background', close: 'Close',
       storyTitle: 'Developed by a construction professional',
       story1: 'As for me, I am a builder by trade and have worked in construction since 2012. I am currently studying to become a construction engineer.',
-      story2: 'Raksa grew out of my own needs. I wanted a handy phone tool, especially for calculating diagonal measurements, but could not find a suitable one. So I built a simple app for myself, and it has served me well.',
+      story2: 'Raksa grew out of my own needs. I wanted a handy phone tool, especially for calculating diagonal measurements, but could not find a suitable one. So I built a simple app for myself, and it served me well.',
       story3: 'I tailored the app to my own tasks and refined it in practical work. The solutions are based on my broad work experience, and the calculators are made for the situations that come up in construction work.',
       story4: 'Further development and new ideas have been AI-assisted. That has made wider product development possible, but every function and detail has been carefully thought through from the point of view of construction work.',
       story5: 'What matters most is clarity, simplicity and speed.',
