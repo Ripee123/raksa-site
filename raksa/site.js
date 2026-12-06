@@ -6,8 +6,8 @@
     fi: {
       skip: 'Siirry sisältöön', subtitle: 'Rakennuslaskuri', settings: 'Asetukset', language: 'Kieli', theme: 'Teema',
       system: 'Järjestelmä', light: 'Vaalea', dark: 'Tumma', privacy: 'Tietosuoja', home: 'Etusivu', support: 'Tuki', footerNav: 'Alatunniste',
-      version: 'Versio 1.3.231', aiNote: 'Kehitetty tekoälyn avustamana',
-      pageTitle: 'Raksa | Rakennuslaskuri',
+      version: 'Versio 1.3.241', aiNote: 'Kehitetty tekoälyn avustamana',
+      pageTitle: 'Raksa – ilmainen rakennuslaskuri Androidille',
       pageDescription: 'Raksa on Android-sovellus rakentamisen laskentaan: suorakulmainen kolmio, mitoitus, pinta-alat ja tilavuudet 3D-kuvineen. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.',
       ogDescription: 'Kolmiolaskin, mitoitus, pinta-alat ja tilavuudet rakennustyön käytännön tilanteisiin. Laskimet toimivat ilman verkkoyhteyttä.',
       ogImageAlt: 'Raksa-rakennuslaskurin logo ja pinta-alanäkymä',
@@ -73,8 +73,8 @@
     en: {
       skip: 'Skip to content', subtitle: 'Construction calculator', settings: 'Settings', language: 'Language', theme: 'Theme',
       system: 'System', light: 'Light', dark: 'Dark', privacy: 'Privacy', home: 'Home', support: 'Support', footerNav: 'Footer',
-      version: 'Version 1.3.231', aiNote: 'Developed with AI assistance',
-      pageTitle: 'Raksa | Construction calculator',
+      version: 'Version 1.3.241', aiNote: 'Developed with AI assistance',
+      pageTitle: 'Raksa – free construction calculator for Android',
       pageDescription: 'Raksa is an Android app for construction calculations: right triangles, dimensioning, areas and volumes with 3D views. The calculators work offline and without a user account.',
       ogDescription: 'Triangle calculator, dimensioning, areas and volumes for practical construction work. The calculators work offline.',
       ogImageAlt: 'Raksa construction calculator logo and areas screen',

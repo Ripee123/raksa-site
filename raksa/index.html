@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>(function(){var r=document.documentElement,t,l;try{t=localStorage.getItem('raksa-theme');l=localStorage.getItem('raksa-language')}catch(e){}if(t!=='light'&&t!=='dark')t='system';if(l!=='fi'&&l!=='en'){l=(navigator.languages||[navigator.language||'']).some(function(x){return /^fi(\b|-)/i.test(x)})?'fi':'en'}r.dataset.theme=t;r.dataset.resolvedTheme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;r.lang=l})();</script>
-<title>Raksa | Rakennuslaskuri</title>
+<title>Raksa – ilmainen rakennuslaskuri Androidille</title>
 <meta name="description" content="Raksa on Android-sovellus rakentamisen laskentaan: suorakulmainen kolmio, mitoitus, pinta-alat ja tilavuudet 3D-kuvineen. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä." data-i18n-content="pageDescription">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F5F2EC">
@@ -13,10 +13,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=32">
+<link rel="stylesheet" href="style.css?v=33">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raksa">
-<meta property="og:title" content="Raksa | Rakennuslaskuri" data-i18n-content="pageTitle">
+<meta property="og:title" content="Raksa – ilmainen rakennuslaskuri Androidille" data-i18n-content="pageTitle">
 <meta property="og:description" content="Kolmiolaskin, mitoitus, pinta-alat ja tilavuudet rakennustyön käytännön tilanteisiin. Laskimet toimivat ilman verkkoyhteyttä." data-i18n-content="ogDescription">
 <meta property="og:url" content="https://www.rikalo.fi/raksa/">
 <meta property="og:image" content="https://www.rikalo.fi/raksa/assets/social-preview.png">
@@ -26,7 +26,25 @@
 <meta property="og:locale" content="fi_FI">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<script src="site.js?v=32" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Raksa",
+  "alternateName": "Raksa – Rakennuslaskuri",
+  "description": "Ilmainen rakennuslaskuri Androidille: suorakulmainen kolmio, mitoitus (jaotettu ja sovitettu jako), pinta-alat ja tilavuudet 3D-kuvineen. Toimii ilman verkkoyhteyttä ja käyttäjätiliä.",
+  "url": "https://www.rikalo.fi/raksa/",
+  "installUrl": "https://play.google.com/store/apps/details?id=fi.rikalo.raksa",
+  "image": "https://www.rikalo.fi/raksa/assets/social-preview.png",
+  "operatingSystem": "Android",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": ["fi", "en"],
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Organization", "name": "Rikalo", "url": "https://www.rikalo.fi/" }
+}
+</script>
+<script src="site.js?v=33" defer></script>
 </head>
 <body data-page="home">
 <a class="skip" href="#main" data-i18n="skip">Siirry sisältöön</a>
@@ -61,7 +79,7 @@
       <h1 data-i18n="title">Mitat ja jaot selkeästi työmaalla</h1>
       <p class="lead" data-i18n="lead">Raksa ratkaisee suorakulmaisen kolmion, laskee mittapisteet toistuville rakenteille, kuten tolppajaolle ja rimoitukselle, sekä laskee eri muotojen pinta-alat ja tilavuudet. Laskimet toimivat ilman verkkoyhteyttä ja käyttäjätiliä.</p>
       <div class="actions">
-        <a class="button primary play-link" href="https://play.google.com/store/apps/details?id=fi.rikalo.raksa" rel="noopener"><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span data-i18n="playGet">Lataa Google Playsta</span></a>
+        <a class="button primary play-link" href="https://play.google.com/store/apps/details?id=fi.rikalo.raksa&amp;referrer=utm_source%3Drikalo.fi%26utm_campaign%3Dwebsite" rel="noopener"><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span data-i18n="playGet">Lataa Google Playsta</span></a>
         <a class="button secondary" href="#tools" data-i18n="explore">Katso työkalut</a>
       </div>
       <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status">Android 8.0 tai uudempi</span></p>
@@ -177,7 +195,7 @@
     <a href="privacy.html" data-i18n="privacy">Tietosuoja</a>
     <a href="support.html" data-i18n="support">Tuki</a>
   </nav>
-  <small><span data-i18n="version">Versio 1.3.231</span> · © 2026 Rikalo · <span data-i18n="aiNote">Kehitetty tekoälyn avustamana</span></small>
+  <small><span data-i18n="version">Versio 1.3.241</span> · © 2026 Rikalo · <span data-i18n="aiNote">Kehitetty tekoälyn avustamana</span></small>
 </footer>
 </body>
 </html>
