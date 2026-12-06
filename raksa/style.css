@@ -216,7 +216,7 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 .story-link:hover { text-decoration-color: currentColor; }
 .story-link .icon { width: 20px; height: 20px; fill: currentColor; }
 .story {
-  width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); margin: auto; padding: 32px clamp(20px, 5vw, 36px) 28px;
+  width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); overflow-y: auto; overscroll-behavior: contain; margin: auto; padding: 32px clamp(20px, 5vw, 36px) 28px;
   color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
 }
 .story[open] { animation: panel-in 220ms var(--ease); }
@@ -225,6 +225,9 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 .story p { margin: 0 0 14px; color: var(--muted); line-height: 1.65; }
 .story .eyebrow { margin-bottom: .5rem; color: var(--gold); }
 .story .story-values { margin: 20px 0 0; padding: 14px 18px; color: var(--text); font-weight: 700; background: var(--gold-soft); border-left: 4px solid var(--gold-line); border-radius: 0 14px 14px 0; }
+.story .story-signature { display: flex; flex-direction: column; gap: 2px; margin: 20px 0 0; }
+.story .story-signature b { color: var(--text); font-size: 1.05rem; }
+.story .story-signature span { color: var(--muted); font-size: .92rem; }
 .story-close {
   position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
   color: var(--muted); background: none; border: 0; border-radius: 50%; cursor: pointer;

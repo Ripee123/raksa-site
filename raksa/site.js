@@ -59,11 +59,14 @@
       growText: 'Raksaa kehitetään vähitellen, ja uudetkin työkalut toimivat ilman verkkoyhteyttä.',
       next1: 'Lisää rakentamisen laskureita ja käytännön työkaluja', next2: 'Nykyisten laskimien hiominen käyttäjien palautteen perusteella',
       notice: 'Raksa on laskennan ja mitoituksen apuväline. Tarkista syötetyt arvot, tulokset ja kriittiset mitat ennen työn toteuttamista.',
-      storyOpen: 'Raksan tausta', storyFooter: 'Taustaa', storyEyebrow: 'Taustaa', storyTitle: 'Rakennusalan ammattilaisen tekemä', close: 'Sulje',
-      story1: 'Olen työskennellyt rakennusalalla vuodesta 2012. Halusin puhelimeen näppärän työkalun ennen kaikkea ristimittojen laskemiseen. Sopivaa ei löytynyt, joten tein itselleni yksinkertaisen sovelluksen, ja se on palvellut hyvin.',
-      story2: 'Räätälöin sovelluksen omiin työtehtäviini ja viilasin sitä käytännön työssä. Työkokemukseni on laaja, ja ratkaisut on tehty sen pohjalta niihin tilanteisiin, joita rakennustyössä tulee vastaan.',
-      story3: 'Laajempi jatkokehitys ja ideointi on tehty tekoälyn avustamana. Se on mahdollistanut laajemman tuotekehityksen, mutta jokainen toiminto ja yksityiskohta on mietitty tarkasti niin, että se on kätevä rakennustyössä.',
-      story4: 'Tärkeintä on selkeys, yksinkertaisuus ja nopeus.',
+      storyOpen: 'Raksan tausta', storyFooter: 'Taustaa', storyEyebrow: 'Taustaa', close: 'Sulje',
+      storyTitle: 'Rakennusalan ammattilaisen kehittämä',
+      story1: 'Olen ammatiltani talonrakentaja ja työskennellyt rakennusalalla vuodesta 2012. Tällä hetkellä opiskelen rakennusinsinööriksi.',
+      story2: 'Raksa sai alkunsa omasta tarpeesta. Halusin puhelimeen näppärän työkalun erityisesti ristimittojen laskemiseen, mutta sopivaa ei löytynyt. Tein siksi itselleni yksinkertaisen sovelluksen, joka on palvellut minua hyvin.',
+      story3: 'Räätälöin sovellusta omiin työtehtäviini ja hioin sitä käytännön työssä. Ratkaisut perustuvat laajaan työkokemukseeni, ja laskimet on tehty niihin tilanteisiin, joita rakennustyössä tulee vastaan.',
+      story4: 'Laajempi jatkokehitys ja ideointi on tehty tekoälyn avustamana. Se on mahdollistanut laajemman tuotekehityksen, mutta jokainen toiminto ja yksityiskohta on mietitty tarkasti rakennustyön kannalta.',
+      story5: 'Tärkeintä on selkeys, yksinkertaisuus ja nopeus.',
+      storyRole: 'Talonrakentaja, rakennusinsinööriopiskelija',
       privacyPageTitle: 'Raksa | Tietosuojaseloste',
       privacyDescription: 'Raksa-Android-sovelluksen ja raksa-verkkosivun tietosuojaseloste.',
       privacyEyebrow: 'Raksa · Rakennuslaskuri', privacyTitle: 'Tietosuojaseloste',
@@ -131,11 +134,14 @@
       growText: 'Raksa is developed step by step, and new tools will also work offline.',
       next1: 'More construction calculators and practical tools', next2: 'Refining the current calculators based on user feedback',
       notice: 'Raksa is a calculation and dimensioning aid. Check entered values, results and critical dimensions before carrying out the work.',
-      storyOpen: 'About Raksa', storyFooter: 'Background', storyEyebrow: 'Background', storyTitle: 'Made by a construction professional', close: 'Close',
-      story1: 'I have worked in construction since 2012. Above all, I wanted a handy phone tool for calculating diagonal measurements. I could not find one that suited me, so I built a simple app for myself, and it has served me well.',
-      story2: 'I tailored the app to my own tasks at work and refined it on the job. My work experience is broad, and the solutions are based on it, made for the situations that come up in construction work.',
-      story3: 'Further development and new ideas have been AI-assisted. That has made wider product development possible, but every function and detail has been thought through carefully so that it is handy in construction work.',
-      story4: 'What matters most is clarity, simplicity and speed.',
+      storyOpen: 'About Raksa', storyFooter: 'Background', storyEyebrow: 'Background', close: 'Close',
+      storyTitle: 'Developed by a construction professional',
+      story1: 'I am a builder by trade and have worked in construction since 2012. I am currently studying to become a construction engineer.',
+      story2: 'Raksa grew out of my own needs. I wanted a handy phone tool, especially for calculating diagonal measurements, but could not find a suitable one. So I built a simple app for myself, and it has served me well.',
+      story3: 'I tailored the app to my own tasks and refined it in practical work. The solutions are based on my broad work experience, and the calculators are made for the situations that come up in construction work.',
+      story4: 'Further development and new ideas have been AI-assisted. That has made wider product development possible, but every function and detail has been carefully thought through from the point of view of construction work.',
+      story5: 'What matters most is clarity, simplicity and speed.',
+      storyRole: 'Builder, construction engineering student',
       privacyPageTitle: 'Raksa | Privacy Policy',
       privacyDescription: 'Privacy Policy for the Raksa Android app and this website.',
       privacyEyebrow: 'Raksa · Construction calculator', privacyTitle: 'Privacy Policy',
@@ -210,7 +216,7 @@
   }
 
   /* Contact details are kept out of the HTML source to reduce scraping; they are decoded only in the browser.
-     The developer's name is shown only where it is required: as the controller in the privacy policy. */
+     The developer's name is shown in the privacy policy (controller) and, by the owner's choice, signs the home page background story. */
   const decode = (value) => [...atob(value)].reverse().join('');
   const CONTACT = { name: 'aWhvTCBvdHNpUg==', email: 'bW9jLmxpYW1nQG9sYWtpci5pa3V0' };
   document.querySelectorAll('[data-contact] .reveal').forEach((btn) => {
