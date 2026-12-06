@@ -224,8 +224,8 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 .story h2 { margin: 0 0 16px; padding-right: 40px; font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.15; }
 .story p { margin: 0 0 14px; color: var(--muted); line-height: 1.65; }
 .story .eyebrow { margin-bottom: .5rem; color: var(--gold); }
-.story .story-values { margin: 20px 0 0; padding: 14px 18px; color: var(--text); font-weight: 700; background: var(--gold-soft); border-left: 4px solid var(--gold-line); border-radius: 0 14px 14px 0; }
-.story .story-signature { display: flex; flex-direction: column; gap: 2px; margin: 20px 0 0; }
+.story .story-values { margin: 6px 0 20px; padding: 14px 18px; color: var(--text); font-weight: 700; background: var(--gold-soft); border-left: 4px solid var(--gold-line); border-radius: 0 14px 14px 0; }
+.story .story-signature { display: flex; flex-direction: column; gap: 2px; margin: 18px 0 0; }
 .story .story-signature b { color: var(--text); font-size: 1.05rem; }
 .story .story-signature span { color: var(--muted); font-size: .92rem; }
 .story-close {
