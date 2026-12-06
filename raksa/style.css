@@ -206,6 +206,34 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 .reveal { padding: 0; color: var(--accent); font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; cursor: pointer; }
 .doc-body .summary, .doc-body .callout { margin: 24px 0; padding: 24px 24px 24px 28px; background: var(--gold-soft); border-top: 0; border-left: 4px solid var(--gold-line); border-radius: 0 18px 18px 0; }
 
+/* Background story */
+.story-link {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 10px; padding: 0;
+  color: var(--accent); font: inherit; font-weight: 700; background: none; border: 0; cursor: pointer;
+  text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px;
+  transition: text-decoration-color 200ms var(--ease);
+}
+.story-link:hover { text-decoration-color: currentColor; }
+.story-link .icon { width: 20px; height: 20px; fill: currentColor; }
+.story {
+  width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); margin: auto; padding: 32px clamp(20px, 5vw, 36px) 28px;
+  color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.story[open] { animation: panel-in 220ms var(--ease); }
+.story::backdrop { background: rgba(14, 16, 20, .5); }
+.story h2 { margin: 0 0 16px; padding-right: 40px; font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.15; }
+.story p { margin: 0 0 14px; color: var(--muted); line-height: 1.65; }
+.story .eyebrow { margin-bottom: .5rem; color: var(--gold); }
+.story .story-values { margin: 20px 0 0; padding: 14px 18px; color: var(--text); font-weight: 700; background: var(--gold-soft); border-left: 4px solid var(--gold-line); border-radius: 0 14px 14px 0; }
+.story-close {
+  position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  color: var(--muted); background: none; border: 0; border-radius: 50%; cursor: pointer;
+}
+.story-close:hover { color: var(--text); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.story-close .icon { width: 22px; height: 22px; fill: currentColor; }
+.footer-link { padding: 0; color: inherit; font: inherit; background: none; border: 0; cursor: pointer; }
+.footer-link:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+
 /* Footer */
 .site-footer {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px;

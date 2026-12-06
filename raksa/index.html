@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=34">
+<link rel="stylesheet" href="style.css?v=35">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raksa">
 <meta property="og:title" content="Raksa – ilmainen rakennuslaskuri Androidille" data-i18n-content="pageTitle">
@@ -44,7 +44,7 @@
   "author": { "@type": "Organization", "name": "Rikalo", "url": "https://www.rikalo.fi/" }
 }
 </script>
-<script src="site.js?v=34" defer></script>
+<script src="site.js?v=35" defer></script>
 </head>
 <body data-page="home">
 <a class="skip" href="#main" data-i18n="skip">Siirry sisältöön</a>
@@ -83,6 +83,7 @@
         <a class="button secondary" href="#tools" data-i18n="explore">Katso työkalut</a>
       </div>
       <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status">Android 8.0 tai uudempi</span></p>
+      <button class="story-link" type="button" data-story-open aria-haspopup="dialog" aria-controls="storyDialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Z"/></svg><span data-i18n="storyOpen">Miksi tein Raksan?</span></button>
     </div>
   </section>
 
@@ -189,11 +190,22 @@
   </aside>
 </main>
 
+<dialog id="storyDialog" class="story" aria-labelledby="storyTitle">
+  <button class="story-close" type="button" data-story-close aria-label="Sulje" data-i18n-aria="close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
+  <p class="eyebrow" data-i18n="storyEyebrow">Taustaa</p>
+  <h2 id="storyTitle" data-i18n="storyTitle">Miksi tein Raksan</h2>
+  <p data-i18n="story1">Olen työskennellyt rakennusalalla vuodesta 2012. Halusin puhelimeen näppärän työkalun ennen kaikkea ristimittojen laskemiseen. Sopivaa ei löytynyt, joten tein itselleni yksinkertaisen sovelluksen, ja se on palvellut hyvin.</p>
+  <p data-i18n="story2">Räätälöin sovelluksen omiin työtehtäviini ja viilasin sitä käytännön työssä. Työkokemukseni on laaja, ja ratkaisut on tehty sen pohjalta niihin tilanteisiin, joita rakennustyössä tulee vastaan.</p>
+  <p data-i18n="story3">Laajempi jatkokehitys ja ideointi on tehty tekoälyn avustamana. Se on mahdollistanut laajemman tuotekehityksen, mutta jokainen toiminto ja yksityiskohta on mietitty tarkasti niin, että se on kätevä rakennustyössä.</p>
+  <p class="story-values" data-i18n="story4">Tärkeintä on selkeys, yksinkertaisuus ja nopeus.</p>
+</dialog>
+
 <footer class="site-footer">
   <b>RAKSA</b>
   <nav aria-label="Alatunniste" data-i18n-aria="footerNav">
     <a href="privacy.html" data-i18n="privacy">Tietosuoja</a>
     <a href="support.html" data-i18n="support">Tuki</a>
+    <button class="footer-link" type="button" data-story-open aria-haspopup="dialog" aria-controls="storyDialog" data-i18n="storyFooter">Taustaa</button>
   </nav>
   <small><span data-i18n="version">Versio 1.3.242</span> · © 2026 Rikalo · <span data-i18n="aiNote">Kehitetty tekoälyn avustamana</span></small>
 </footer>

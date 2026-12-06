@@ -59,6 +59,11 @@
       growText: 'Raksaa kehitetään vähitellen, ja uudetkin työkalut toimivat ilman verkkoyhteyttä.',
       next1: 'Lisää rakentamisen laskureita ja käytännön työkaluja', next2: 'Nykyisten laskimien hiominen käyttäjien palautteen perusteella',
       notice: 'Raksa on laskennan ja mitoituksen apuväline. Tarkista syötetyt arvot, tulokset ja kriittiset mitat ennen työn toteuttamista.',
+      storyOpen: 'Miksi tein Raksan?', storyFooter: 'Taustaa', storyEyebrow: 'Taustaa', storyTitle: 'Miksi tein Raksan', close: 'Sulje',
+      story1: 'Olen työskennellyt rakennusalalla vuodesta 2012. Halusin puhelimeen näppärän työkalun ennen kaikkea ristimittojen laskemiseen. Sopivaa ei löytynyt, joten tein itselleni yksinkertaisen sovelluksen, ja se on palvellut hyvin.',
+      story2: 'Räätälöin sovelluksen omiin työtehtäviini ja viilasin sitä käytännön työssä. Työkokemukseni on laaja, ja ratkaisut on tehty sen pohjalta niihin tilanteisiin, joita rakennustyössä tulee vastaan.',
+      story3: 'Laajempi jatkokehitys ja ideointi on tehty tekoälyn avustamana. Se on mahdollistanut laajemman tuotekehityksen, mutta jokainen toiminto ja yksityiskohta on mietitty tarkasti niin, että se on kätevä rakennustyössä.',
+      story4: 'Tärkeintä on selkeys, yksinkertaisuus ja nopeus.',
       privacyPageTitle: 'Raksa | Tietosuojaseloste',
       privacyDescription: 'Raksa-Android-sovelluksen ja raksa-verkkosivun tietosuojaseloste.',
       privacyEyebrow: 'Raksa · Rakennuslaskuri', privacyTitle: 'Tietosuojaseloste',
@@ -126,6 +131,11 @@
       growText: 'Raksa is developed step by step, and new tools will also work offline.',
       next1: 'More construction calculators and practical tools', next2: 'Refining the current calculators based on user feedback',
       notice: 'Raksa is a calculation and dimensioning aid. Check entered values, results and critical dimensions before carrying out the work.',
+      storyOpen: 'Why I built Raksa', storyFooter: 'Background', storyEyebrow: 'Background', storyTitle: 'Why I built Raksa', close: 'Close',
+      story1: 'I have worked in construction since 2012. Above all, I wanted a handy phone tool for calculating diagonal measurements. I could not find one that suited me, so I built a simple app for myself, and it has served me well.',
+      story2: 'I tailored the app to my own tasks at work and refined it on the job. My work experience is broad, and the solutions are based on it, made for the situations that come up in construction work.',
+      story3: 'Further development and new ideas have been AI-assisted. That has made wider product development possible, but every function and detail has been thought through carefully so that it is handy in construction work.',
+      story4: 'What matters most is clarity, simplicity and speed.',
       privacyPageTitle: 'Raksa | Privacy Policy',
       privacyDescription: 'Privacy Policy for the Raksa Android app and this website.',
       privacyEyebrow: 'Raksa · Construction calculator', privacyTitle: 'Privacy Policy',
@@ -263,4 +273,20 @@
     if (e.key === 'Escape') popups.forEach((popup) => { if (popup.isOpen()) setPopup(popup, false, true); });
   });
   addEventListener('pagehide', () => popups.forEach((popup) => setPopup(popup, false, false)));
+
+  /* Background story dialog (home page): opened from the hero and the footer; Esc and a click outside close it. */
+  const story = document.getElementById('storyDialog');
+  if (story && typeof story.showModal === 'function') {
+    let opener = null;
+    document.querySelectorAll('[data-story-open]').forEach((btn) => btn.addEventListener('click', () => {
+      opener = btn;
+      popups.forEach((popup) => { if (popup.isOpen()) setPopup(popup, false, false); });
+      story.showModal();
+    }));
+    story.querySelector('[data-story-close]')?.addEventListener('click', () => story.close());
+    story.addEventListener('click', (e) => { if (e.target === story) story.close(); });
+    story.addEventListener('close', () => opener?.focus());
+  } else {
+    document.querySelectorAll('[data-story-open]').forEach((btn) => { btn.hidden = true; });
+  }
 })();
