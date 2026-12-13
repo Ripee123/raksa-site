@@ -187,6 +187,7 @@ html[lang="fi"] [data-lang="en"], html[lang="en"] [data-lang="fi"] { display: no
 
 .notice { margin-bottom: 72px; padding: 20px 24px; color: var(--muted); background: var(--gold-soft); border-left: 4px solid var(--gold-line); border-radius: 0 16px 16px 0; }
 .notice p { margin: 0; }
+.notice .trademark { margin-top: 10px; font-size: .85em; }
 
 /* Document pages (privacy, support) */
 .doc { padding: 56px 0 72px; }
