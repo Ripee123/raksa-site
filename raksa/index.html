@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>(function(){var r=document.documentElement,t,l;try{t=localStorage.getItem('raksa-theme');l=localStorage.getItem('raksa-language')}catch(e){}if(t!=='light'&&t!=='dark')t='system';if(l!=='fi'&&l!=='en'){l=(navigator.languages||[navigator.language||'']).some(function(x){return /^fi(\b|-)/i.test(x)})?'fi':'en'}r.dataset.theme=t;r.dataset.resolvedTheme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t;r.lang=l})();</script>
 <title>Raksa – rakennuslaskuri Androidille</title>
-<meta name="description" content="Raksa on Android-sovellus rakentamisen laskentaan: suorakulmainen kolmio, mitoitus, pinta-alat ja tilavuudet 3D-kuvineen, laattamenekki sekä DWG-, DXF- ja PDF-piirustusten ja kuvien katselu ja mittaus. Metriset tai imperial-yksiköt. Toimii ilman verkkoyhteyttä ja käyttäjätiliä." data-i18n-content="pageDescription">
+<meta name="description" content="Raksa on Android-sovellus rakentamisen laskentaan: suorakulmainen kolmio, mitoitus, pinta-alat ja tilavuudet 3D-kuvineen, portaat ja materiaalien menekki sekä DWG-, DXF- ja PDF-piirustusten katselu ja mittaus. Projektit kokoaa työmaan tiedot. Toimii ilman verkkoyhteyttä ja käyttäjätiliä." data-i18n-content="pageDescription">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F5F2EC">
 <link rel="canonical" href="https://www.rikalo.fi/raksa/">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Raksa">
 <meta property="og:title" content="Raksa – rakennuslaskuri Androidille" data-i18n-content="pageTitle">
-<meta property="og:description" content="Kolmiolaskin, mitoitus, pinta-alat, tilavuudet, laattamenekki ja piirustusten mittaus rakennustyön käytännön tilanteisiin. Toimii ilman verkkoyhteyttä." data-i18n-content="ogDescription">
+<meta property="og:description" content="Kolmiolaskin, mitoitus, pinta-alat, tilavuudet, portaat, materiaalien menekki, piirustusten mittaus ja projektit rakennustyöhön. Toimii ilman verkkoyhteyttä." data-i18n-content="ogDescription">
 <meta property="og:url" content="https://www.rikalo.fi/raksa/">
 <meta property="og:image" content="https://www.rikalo.fi/raksa/assets/social-preview.png">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
   "@type": "MobileApplication",
   "name": "Raksa",
   "alternateName": "Raksa – Rakennuslaskuri",
-  "description": "Rakennuslaskuri Androidille: suorakulmainen kolmio, mitoitus (jaotettu ja sovitettu jako), pinta-alat ja tilavuudet 3D-kuvineen, laattamenekki sekä DWG-, DXF- ja PDF-piirustusten ja kuvien katselu ja mittaus. Metriset tai imperial-yksiköt. Toimii ilman verkkoyhteyttä ja käyttäjätiliä.",
+  "description": "Rakennuslaskuri Androidille: suorakulmainen kolmio, mitoitus, pinta-alat ja tilavuudet 3D-kuvineen, portaat ja materiaalien menekki sekä DWG-, DXF- ja PDF-piirustusten katselu ja mittaus. Projektit kokoaa työmaan tiedot. Metriset tai imperial-yksiköt. Toimii ilman verkkoyhteyttä ja käyttäjätiliä.",
   "url": "https://www.rikalo.fi/raksa/",
   "installUrl": "https://play.google.com/store/apps/details?id=fi.rikalo.raksa",
   "image": "https://www.rikalo.fi/raksa/assets/social-preview.png",
@@ -44,7 +44,7 @@
   "author": { "@type": "Organization", "name": "Rikalo", "url": "https://www.rikalo.fi/" }
 }
 </script>
-<script src="site.js?v=48" defer></script>
+<script src="site.js?v=49" defer></script>
 </head>
 <body data-page="home">
 <a class="skip" href="#main" data-i18n="skip">Siirry sisältöön</a>
@@ -77,12 +77,12 @@
     <div class="hero-text">
       <p class="eyebrow" data-i18n="eyebrow">Android-sovellus rakentamiseen</p>
       <h1 data-i18n="title">Mitat ja jaot selkeästi työmaalla</h1>
-      <p class="lead" data-i18n="lead">Raksa ratkaisee suorakulmaisen kolmion, laskee mittapisteet toistuville rakenteille, kuten tolppajaolle ja rimoitukselle, laskee eri muotojen pinta-alat ja tilavuudet sekä laattojen ja laastien määrät. Piirustuksissa avaat DWG- ja DXF-piirustukset, Raksa Prolla myös PDF-piirustukset ja kuvat, ja mittaat niistä. Kaikki toimii ilman verkkoyhteyttä ja käyttäjätiliä.</p>
+      <p class="lead" data-i18n="lead">Raksa laskee suorakulmaisen kolmion, tolppajaon ja rimoituksen mittapisteet, pinta-alat, tilavuudet, portaat ja materiaalien menekin. Piirustuksissa avaat DWG- ja DXF-piirustukset ja mittaat niistä. Raksa Pro lisää muun muassa Projektit, PDF-piirustukset ja kuvat sekä Menekin muut materiaalit. Kaikki toimii ilman verkkoyhteyttä ja käyttäjätiliä.</p>
       <div class="actions">
         <a class="button primary play-link" href="https://play.google.com/store/apps/details?id=fi.rikalo.raksa&amp;referrer=utm_source%3Drikalo.fi%26utm_campaign%3Dwebsite" rel="noopener"><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span data-i18n="playGet">Lataa Google Playsta</span></a>
         <a class="button secondary" href="#tools" data-i18n="explore">Katso työkalut</a>
       </div>
-      <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status">Android 8.0 tai uudempi · Raksa Pro on kertamaksu, muut työkalut ilman ostoa</span></p>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="status">Android 8.0 tai uudempi · Raksa Pro on kertamaksu, muu toimii ilman ostoa</span></p>
       <button class="story-link" type="button" data-story-open aria-haspopup="dialog" aria-controls="storyDialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Z"/></svg><span data-i18n="storyOpen">Raksan tausta</span></button>
     </div>
   </section>
@@ -90,7 +90,7 @@
   <section id="tools" class="tools container">
     <div class="section-heading">
       <p class="eyebrow" data-i18n="toolsEyebrow">Työkalut</p>
-      <h2 data-i18n="toolsTitle">Kuusi työkalua rakentamiseen</h2>
+      <h2 data-i18n="toolsTitle">Kahdeksan työkalua rakentamiseen</h2>
     </div>
 
     <article class="tool">
@@ -105,7 +105,7 @@
         </ul>
       </div>
       <figure class="phone-shot">
-        <img data-shot="triangle" src="assets/screens/triangle-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan kolmiolaskin: kateetit 3600 mm ja 1200 mm, tuloksena hypotenuusa 3794.73 mm, kulmat 18.43° ja 71.57°, kolmion kuva ja pinta-ala 2.16 m²" data-i18n-alt="triangleAlt">
+        <img data-shot="triangle" src="assets/screens/triangle-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan kolmiolaskin: kateetit 3000 mm ja 4000 mm, tuloksena hypotenuusa 5000 mm, kulmat 53.13° ja 36.87° sekä kolmion kuva" data-i18n-alt="triangleAlt">
       </figure>
     </article>
 
@@ -115,13 +115,13 @@
         <h3 data-i18n="dimTitle">Mitoitus</h3>
         <p data-i18n="dimText">Laske mittapisteet ja materiaalien paikat aloituksen, jaon, mitan tai pisteiden määrän perusteella. Tulos päivittyy heti, kun muutat arvoja.</p>
         <ul>
-          <li data-i18n="dim1">Kolme laskentatapaa: Jaotettu (tunnettu pisteiden määrä), Mitoitettu (kiinteä jako annettuun mittaan) ja Sovitettu (jako sovitetaan annettuun pituuteen). Tilaa vaihdetaan pyyhkäisemällä</li>
+          <li data-i18n="dim1">Kolme laskentatapaa: Jaotettu (tunnettu pisteiden määrä), Mitoitettu (kiinteä jako annettuun mittaan) ja Sovitettu (jako sovitetaan annettuun pituuteen). Tilaa vaihdetaan pyyhkäisemällä.</li>
           <li data-i18n="dim2">Materiaalin vahvuus, keskitys välin tai pisteen mukaan ja lukittava mitta</li>
           <li data-i18n="dim3">Mittajana, jota voi zoomata koko näytössä, ja mittapisteiden lista</li>
         </ul>
       </div>
       <figure class="phone-shot">
-        <img data-shot="dimensions" src="assets/screens/dimensions-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan mitoitus: Mitoitettu-tila, mitta 3000 mm, jako 600 mm ja materiaali 48 mm, tuloksena kuusi pistettä, mittajana ja listaus" data-i18n-alt="dimensionsAlt">
+        <img data-shot="dimensions" src="assets/screens/dimensions-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan mitoitus: Jaotettu-tila, jako 600 mm, aloitus 50 mm ja viisi pistettä, tuloksena mitta 1850 mm ja mittajana" data-i18n-alt="dimensionsAlt">
       </figure>
     </article>
 
@@ -137,7 +137,7 @@
         </ul>
       </div>
       <figure class="phone-shot">
-        <img data-shot="areas" src="assets/screens/areas-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan pinta-alat: nelikulmio taitetulla yläpinnalla 6000 × 4000 × 2500 mm ja harja 4200 mm, 3D-kuva ja pohja 24 m²" data-i18n-alt="areasAlt">
+        <img data-shot="areas" src="assets/screens/areas-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan pinta-alat: nelikulmio taitetulla yläpinnalla 6000 × 4000 × 2500 mm ja harja 4200 mm, 3D-kuva ja yhteensä 112.3 m²" data-i18n-alt="areasAlt">
       </figure>
     </article>
 
@@ -161,31 +161,63 @@
       <div class="tool-text">
         <span class="tool-number">05</span>
         <h3 data-i18n="usageTitle">Menekki</h3>
-        <p data-i18n="usageText">Laske, paljonko laattoja ja laastia tarvitaan. Anna pinta-ala suoraan tai tuo se Pinta-aloista, Kolmiolaskimesta tai Piirustuksista.</p>
+        <p data-i18n="usageText">Laske, paljonko materiaalia tarvitaan. Anna määrä suoraan tai tuo se Pinta-aloista, Tilavuuksista, Kolmiolaskimesta, Mitoituksesta tai Piirustuksista.</p>
         <ul>
-          <li data-i18n="use1">Lattia- ja seinälaatat: laatan koko, sauma, pakettikoko ja hävikki valmiilla arvoilla, imperial-yksiköillä Yhdysvaltain koot</li>
-          <li data-i18n="use2">Laattakampa, saumaussyvyys sekä laatta- ja saumalaastin menekki lasketaan laatan koosta</li>
-          <li data-i18n="use3">Tulos kokonaisina paketteina ja laastipakkauksina. Jaa tarvelista tekstinä tai kuvana.</li>
+          <li data-i18n="use1">Ilman ostoa: laatat laasteineen, betoni, laasti ja tasoite sekä maa-aines painona ja kuormina</li>
+          <li data-i18n="use2">Raksa Prolla: levyt, lattiat ja tapetit, maalit, lakat ja vedeneriste, seinän pakkelointi, puutavara ja kiinnitystarvikkeet</li>
+          <li data-i18n="use3">Tulos kokonaisina paketteina, säkkeinä tai astioina. Lisää halutessasi hinnat ja jaa tarvelista PDF:nä, tekstinä tai kuvana.</li>
         </ul>
       </div>
       <figure class="phone-shot">
-        <img data-shot="usage" src="assets/screens/usage-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan Menekki: pinta-ala 4000 × 3000 mm eli 12 m², kuva pinnasta ja materiaalina lattialaatta, sauma 3 mm, pakettikoko 1.44 m² ja hävikki 10 %" data-i18n-alt="usageAlt">
+        <img data-shot="usage" src="assets/screens/usage-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan Menekki: pinta-ala 3000 × 2500 mm eli 7.5 m², kuva pinnasta ja materiaalina lattialaatta" data-i18n-alt="usageAlt">
       </figure>
     </article>
 
     <article class="tool reverse">
       <div class="tool-text">
         <span class="tool-number">06</span>
+        <h3 data-i18n="stairsTitle">Portaat</h3>
+        <p data-i18n="stairsText">Anna kokonaisnousu, ja Raksa jakaa sen tasan nousuille. Jos portaan pituus on rajattu, anna myös kokonaisetenemä.</p>
+        <ul>
+          <li data-i18n="stairs1">Tavoitteet nousulle ja etenemälle, tai oma nousujen määrä</li>
+          <li data-i18n="stairs2">Viimeinen porras on askelma tai itse kerrostaso</li>
+          <li data-i18n="stairs3">Kuva mittoineen, nousukulma, askelsääntö ja huomautus, jos nousu tai etenemä ei täytä asunnon sisäportaan rajaa</li>
+        </ul>
+      </div>
+      <figure class="phone-shot">
+        <img data-shot="stairs" src="assets/screens/stairs-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan Portaat: kokonaisnousu 2800 mm ja kokonaisetenemä 3900 mm, tuloksena 16 nousua, joista jokainen on 175 mm, ja kuva portaista sivulta" data-i18n-alt="stairsAlt">
+      </figure>
+    </article>
+
+    <article class="tool">
+      <div class="tool-text">
+        <span class="tool-number">07</span>
         <h3 data-i18n="drawTitle">Piirustukset</h3>
         <p data-i18n="drawText">Avaa DWG- ja DXF-piirustukset puhelimessa ja mittaa niistä työmaalla. Raksa Prolla avautuvat myös PDF-piirustukset sekä JPG- ja PNG-kuvat. Piirustus luetaan laitteessa, eikä sitä lähetetä minnekään.</p>
         <ul>
           <li data-i18n="draw1">DWG AutoCAD 2000–2018 -muodoissa ja DXF, Raksa Prolla PDF, JPG ja PNG, myös suoraan tiedostonhallinnasta. Zoomaa myös yhdellä kädellä, siirrä, näytä tai piilota tasoja ja valitse malli, asettelu tai PDF:n sivu.</li>
           <li data-i18n="draw2">Mittaa etäisyys tai pinta-ala. Piste kiinnittyy kulmiin ja viivoihin, myös kuvasta tunnistettuihin. Napauta huonetta, niin Raksa tunnistaa seinät ja valitsee lattia-alan. Valitse useita alueita ja vähennä kalusteet.</li>
-          <li data-i18n="draw3">Yksiköt ja kalibrointi tunnetulla mitalla. Vie mitat Kolmiolaskimeen, Mitoitukseen, Pinta-aloihin, Tilavuuksiin tai Menekkiin, tai alue Omaksi muodoksi.</li>
+          <li data-i18n="draw3">Yksiköt ja kalibrointi tunnetulla mitalla. Vie mitat Kolmiolaskimeen, Mitoitukseen, Pinta-aloihin, Tilavuuksiin tai Menekkiin. Raksa Prolla alueen voi viedä myös Omaksi muodoksi.</li>
         </ul>
       </div>
       <figure class="phone-shot">
         <img data-shot="drawings" src="assets/screens/drawings-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan Piirustukset: pohjapiirustus, johon on mitattu olohuoneen ja keittiön L-muotoinen pinta-ala 39.52 m² kuudesta kulmasta" data-i18n-alt="drawingsAlt">
+      </figure>
+    </article>
+
+    <article class="tool reverse">
+      <div class="tool-text">
+        <span class="tool-number">08</span>
+        <h3 data-i18n="projTitle">Projektit (Raksa Pro)</h3>
+        <p data-i18n="projText">Kokoa työmaan huoneet, laskelmat, muistilistat, kuvat, piirustukset ja aikataulu yhteen paikkaan. Omakotitalon ja remontin pohjissa on huoneet, työvaiheet ja muistilistat valmiina.</p>
+        <ul>
+          <li data-i18n="proj1">Tallenna laskimen tulos projektiin ja huoneeseen. Se avautuu myöhemmin laskimeen samoilla arvoilla.</li>
+          <li data-i18n="proj2">Aikataulu aikajanana. Työvaiheet voi tuoda Microsoft Projectin XML-tiedostosta, Excelistä, CSV:stä, GanttProjectista tai ProjectLibrestä.</li>
+          <li data-i18n="proj3">Projekti on vain puhelimessasi. Voit jakaa sen yhtenä tiedostona varmuuskopioksi tai toiseen puhelimeen.</li>
+        </ul>
+      </div>
+      <figure class="phone-shot">
+        <img data-shot="projects" src="assets/screens/projects-light-fi.webp" width="588" height="1350" loading="lazy" decoding="async" alt="Raksan Projektit: omakotitalon perustiedot, käynnissä oleva työvaihe Runko ja vesikatto sekä huoneiden, laskelmien, muistilistojen ja kuvien määrät" data-i18n-alt="projAlt">
       </figure>
     </article>
   </section>
@@ -197,11 +229,11 @@
     </div>
     <ul class="feature-grid">
       <li><h3 data-i18n="f1Title">Toimii ilman verkkoyhteyttä</h3><p data-i18n="f1Text">Laskenta ja piirustusten luku tapahtuvat puhelimessa, eikä käyttäjätiliä tarvita. Verkkoyhteys tarvitaan vain, kun otat käyttöön automaattisesti käännetyn kielen.</p></li>
-      <li><h3 data-i18n="f2Title">Kopioi, jaa ja vie</h3><p data-i18n="f2Text">Tulosarvon napautus kopioi luvun, jakopainike lähettää laskelman Raksa-tiedostona, jonka toinen avaa omassa Raksassaan, tai kuvana, ja vientipainike siirtää mitat toiseen laskimeen, esimerkiksi kolmiosta tilavuuteen, pinta-alan Menekkiin tai piirustuksesta mitatut leveyden ja pituuden pinta-aloihin.</p></li>
-      <li><h3 data-i18n="f3Title">Tallentuu automaattisesti</h3><p data-i18n="f3Text">Arvot ja asetukset ovat tallessa, kun avaat sovelluksen uudelleen. Tyhjennyksen voi perua.</p></li>
-      <li><h3 data-i18n="f4Title">Omat asetukset</h3><p data-i18n="f4Text">Metriset tai imperial-yksiköt (ft-in, ft², lb), pituusyksikkö kentittäin (mm, cm tai m), 0–3 desimaalia, järjestelmän, vaalea tai tumma teema ja etusivun laskimet haluamaasi järjestykseen.</p></li>
+      <li><h3 data-i18n="f2Title">Kopioi, jaa ja vie</h3><p data-i18n="f2Text">Tulosarvon napautus kopioi luvun. Jakopainike lähettää laskelman tekstinä, kuvana tai Raksa-tiedostona, jonka toinen avaa omassa Raksassaan. Vientipainike siirtää mitat toiseen laskimeen, esimerkiksi pinta-alan Menekkiin.</p></li>
+      <li><h3 data-i18n="f3Title">Tallentuu automaattisesti</h3><p data-i18n="f3Text">Arvot ovat tallessa, kun avaat sovelluksen uudelleen. Historiasta palautat laskimen 20 viimeisintä laskelmaa, ja varmuuskopion voi tallentaa tiedostoon.</p></li>
+      <li><h3 data-i18n="f4Title">Omat asetukset</h3><p data-i18n="f4Text">Metriset tai imperial-yksiköt (ft-in, ft², lb), pituusyksikkö kentittäin (mm, cm tai m), 0–3 desimaalia, vaalea tai tumma teema, näytön pito päällä ja etusivun laskimet haluamaasi järjestykseen.</p></li>
       <li><h3 data-i18n="f5Title">Kielet</h3><p data-i18n="f5Text">Sovellus on suomeksi, englanniksi ja amerikanenglanniksi. Lisäksi yli 50 kieltä on saatavilla automaattisena käännöksenä, joka voi olla epätarkka.</p></li>
-      <li><h3 data-i18n="f6Title">Laskut suoraan kenttään</h3><p data-i18n="f6Text">Raksan oma laskinnäppäimistö: kirjoita kenttään lasku, kuten 2400 ÷ 4 + 15, ja näet tuloksen heti.</p></li>
+      <li><h3 data-i18n="f6Title">Laskut ilman toista laskinta</h3><p data-i18n="f6Text">Kirjoita kenttään lasku, kuten 2400 ÷ 4 + 15, ja näet tuloksen heti. Alapalkista avautuu myös tavallinen laskin, joka muuntaa yksiköitä ja vie tuloksen kenttään.</p></li>
     </ul>
   </section>
 
@@ -242,7 +274,7 @@
     <a href="support.html" data-i18n="support">Tuki</a>
     <button class="footer-link" type="button" data-story-open aria-haspopup="dialog" aria-controls="storyDialog" data-i18n="storyFooter">Taustaa</button>
   </nav>
-  <small><span data-i18n="version">Versio 1.3.373</span> · © 2026 Rikalo · <span data-i18n="aiNote">Kehitetty tekoälyn avustamana</span></small>
+  <small><span data-i18n="version">Versio 1.3.383</span> · © 2026 Rikalo · <span data-i18n="aiNote">Kehitetty tekoälyn avustamana</span></small>
 </footer>
 </body>
 </html>
